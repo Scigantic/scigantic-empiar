@@ -9,6 +9,8 @@ Search and read [EMPIAR](https://www.ebi.ac.uk/empiar/), EMBL-EBI's public archi
 
 EMPIAR is served over EBI's public HTTPS at roughly 1.5 MB/s per connection. `scigantic_empiar` parallelises HTTP range reads, which aggregates to around 5 to 10 MB/s, so you can pull a single frame from a many-GB entry in seconds, decode the MRC, and render the micrograph and its power spectrum. Nothing is copied to disk.
 
+## Quickstart
+
 ```python
 import scigantic_empiar as se
 
